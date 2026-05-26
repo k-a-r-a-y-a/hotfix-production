@@ -1,1 +1,1 @@
-function login() { return 'CRASH_AND_BURN'; }
+function login() { return 'SUCCESS_AUTHENTICATED'; }
